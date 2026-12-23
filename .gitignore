@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Input PDFs and generated conversion output
+data/raw_pdfs/
+data/markdown/
+
+# Test and tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
